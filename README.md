@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Joseph Vijay</h1>
+<h1 align="center">Hi 👋, I'm Rithwick</h1>
 
 <h3 align="center">
 Java Developer • C Programmer • CSE Student
